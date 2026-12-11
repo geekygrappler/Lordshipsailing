@@ -82,7 +82,7 @@ The problem with the first option, the negotiated settlement, was that there was
 
 I spent a lot of time on my boat thinking about what I could do. The advice from many experienced sailors was to GTFO as soon as possible without further engagement with rogue nation states, which I was in full agreement with, but was unable to safely do with my broken forestay. I came extremely close in those two weeks to signing the paper work and borrowing the money.
 
-On the last day I received a call from a local lawyer, who had been advised of my plight. She might be described in antiquated parlance as a real "pitbull" of a lawyer. Her advice summed up to:
+On the last day I had to make a decision, I received a call from a local lawyer, who had been advised of my plight. She might be described in antiquated parlance as a real "pitbull" of a lawyer. Her advice summed up to:
 > They're corrupt. Don't give them a cent.
 
 She also offered to do the case pro bono, so I thought why not, she isn't wrong, let's win in court.
